@@ -165,7 +165,6 @@ body.daeduk-site.is-landing .jd-route-steps h3 { font-size: 1rem; line-height: 1
 /* Two-line title slot keeps the descriptions on one baseline across the row. */
 @media (min-width: 1001px) { body.daeduk-site.is-landing .jd-route-steps h3 { min-height: 3em; } }
 body.daeduk-site.is-landing .jd-route-steps p { font-size: .82rem; line-height: 1.8; margin-bottom: 0; }
-body.daeduk-site.is-landing #ho-so { background: #ffffff; }
 body.daeduk-site.is-landing .jd-faq { background: #f0f2ea; }
 body.daeduk-site.is-landing .jd-faq details { border-color: var(--jd-line); background: #ffffff; border-radius: 12px; }
 body.daeduk-site.is-landing .jd-faq summary { color: var(--jd-ink); }
@@ -248,7 +247,7 @@ body.daeduk-site.is-landing .jd-nowrap { white-space: nowrap; }
   body.daeduk-site.is-landing .lp-header-nav a { padding: 0 2px; font-size: .78rem; }
 }
 
-body.daeduk-site.is-landing :is(.jd-steps-zone, .jd-ecosystem-zone, .jd-campus-zone, .jd-students-zone, .jd-experience, .jd-faq, #ho-so) { background: transparent; }
+body.daeduk-site.is-landing :is(.jd-steps-zone, .jd-ecosystem-zone, .jd-campus-zone, .jd-students-zone, .jd-experience, .jd-faq) { background: transparent; }
 
 /* Benefits with their conditions beside them, and lighter route cards. */
 body.daeduk-site.is-landing .jd-perks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }

@@ -1559,7 +1559,13 @@
 .lp-quick-form-row {
 	display: grid;
 	grid-template-columns: minmax(0, 1.35fr) minmax(110px, 0.65fr);
+	align-items: end;
 	gap: var(--lp-12);
+}
+
+/* A narrow column breaks before "(tùy chọn)", never inside it. */
+.lp-quick-form .field-optional {
+	white-space: nowrap;
 }
 
 .field-optional,
