@@ -10,7 +10,7 @@ $units     = array(
 	'seconds' => array( 'Giây', $left % 60 ),
 );
 ?>
-<section class="section jd-section jd-countdown" id="dem-nguoc" data-countdown="<?php echo esc_attr( $countdown['deadline'] ); ?>">
+<!-- <section class="section jd-section jd-countdown" id="dem-nguoc" data-countdown="<?php echo esc_attr( $countdown['deadline'] ); ?>">
 	<div class="container jd-countdown-inner">
 		<div class="jd-countdown-copy">
 			<p class="jd-eyebrow"><?php echo esc_html( $countdown['label'] ); ?></p>
@@ -25,4 +25,4 @@ $units     = array(
 		<a class="jd-button" href="#dang-ky"<?php echo $left ? '' : ' hidden'; ?>><?php echo esc_html( $countdown['button'] ); ?></a>
 		<p class="jd-countdown-closed"<?php echo $left ? ' hidden' : ''; ?>><?php echo esc_html( $countdown['closed'] ); ?></p>
 	</div>
-</section>
+</section> -->
